@@ -1,0 +1,2 @@
+# Windows-only official MetaQuotes integration. Includes its NumPy dependency.
+MetaTrader5>=5.0.45

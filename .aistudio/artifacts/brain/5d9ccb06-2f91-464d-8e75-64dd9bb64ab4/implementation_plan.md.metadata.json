@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan to fix upload, 503, 200, and hang errors in the AI chart analyzer while adding a Fast vs Full analysis mode selector optimized for both mobile PWA and desktop.",
+  "updatedAt": "2026-12-02T15:55:00.405453889Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

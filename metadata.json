@@ -1,0 +1,8 @@
+{
+  "name": "Trading Eagle · JR System",
+  "description": "Terminal Quant de análisis multi-mercado para Forex, Oro, Cripto e Índices Sintéticos (Deriv y Weltrade) con estrategia Top-Down H4/H1/M15, indicadores personalizables y alertas en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
